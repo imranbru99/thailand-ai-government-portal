@@ -1,0 +1,751 @@
+{
+  "name": "Thailand",
+  "slug": "thailand",
+  "iso2": "TH",
+  "accent": "#A51931",
+  "capital": "Bangkok",
+  "officialName": "Kingdom of Thailand",
+  "tagline": "Thai ministries under the King and Prime Minister Anutin",
+  "population": "≈66 million",
+  "departmentsOnline": 12,
+  "languages": [
+    "Thai"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Thai cabinet under Prime Minister Anutin Charnvirakul",
+    "Separates Bangkok from the provinces",
+    "Names the universal coverage scheme and the education ministries"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher",
+    "finance",
+    "interior",
+    "foreign"
+  ],
+  "nationalFocus": "Universal health coverage, national ID at hospitals, and school and university administration.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Subdistrict"
+    ],
+    "regions": [
+      {
+        "name": "Bangkok",
+        "districts": [
+          {
+            "name": "Pathum Wan",
+            "areas": [
+              "Lumphini",
+              "Wang Mai"
+            ]
+          },
+          {
+            "name": "Khlong Toei",
+            "areas": [
+              "Khlong Toei"
+            ]
+          },
+          {
+            "name": "Bang Rak",
+            "areas": [
+              "Si Lom"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chiang Mai",
+        "districts": [
+          {
+            "name": "Mueang Chiang Mai",
+            "areas": [
+              "Si Phum",
+              "Chang Khlan"
+            ]
+          },
+          {
+            "name": "Mae Rim",
+            "areas": [
+              "Mae Rim"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chonburi",
+        "districts": [
+          {
+            "name": "Mueang Chonburi",
+            "areas": [
+              "Bang Pla Soi"
+            ]
+          },
+          {
+            "name": "Si Racha",
+            "areas": [
+              "Si Racha"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khon Kaen",
+        "districts": [
+          {
+            "name": "Mueang Khon Kaen",
+            "areas": [
+              "Nai Mueang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nakhon Ratchasima",
+        "districts": [
+          {
+            "name": "Mueang Nakhon Ratchasima",
+            "areas": [
+              "Nai Mueang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Songkhla",
+        "districts": [
+          {
+            "name": "Hat Yai",
+            "areas": [
+              "Hat Yai"
+            ]
+          },
+          {
+            "name": "Mueang Songkhla",
+            "areas": [
+              "Bo Yang"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phuket",
+        "districts": [
+          {
+            "name": "Mueang Phuket",
+            "areas": [
+              "Talat Yai"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Surat Thani",
+        "districts": [
+          {
+            "name": "Mueang Surat Thani",
+            "areas": [
+              "Talat"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Constitutional monarchy. The King is head of state. The prime minister, who must be approved under the constitution, chairs the cabinet.",
+  "executive": "Checked 2 December 2026: King Maha Vajiralongkorn (Rama X) is head of state. Anutin Charnvirakul of the Bhumjaithai Party has been prime minister since September 2025.",
+  "repoDescription": "Citizen desk for Thailand following the cabinet under Prime Minister Anutin Charnvirakul and King Rama X, including public health and education ministries. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.thaigov.go.th/",
+    "https://www.moph.go.th/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Public Health",
+      "icon": "HeartPulse",
+      "description": "Public health runs the universal coverage scheme, provincial hospitals and the department of disease control.",
+      "services": [
+        {
+          "name": "Universal coverage entitlement",
+          "description": "Universal coverage entitlement is handled by Ministry of Public Health for a resident of Thailand."
+        },
+        {
+          "name": "Gold card hospital change",
+          "description": "Gold card hospital change is handled by Ministry of Public Health for a resident of Thailand."
+        },
+        {
+          "name": "Disease-control notice",
+          "description": "Disease-control notice is handled by Ministry of Public Health for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Universal coverage entitlement does not show the applicant in Thailand",
+        "Gold card hospital change was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Public Health record"
+      ],
+      "documentTips": [
+        "Start Universal coverage entitlement only after the identity document matches the spelling held by Ministry of Public Health.",
+        "Keep the receipt for Gold card hospital change; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Universal coverage entitlement",
+          "steps": [
+            {
+              "title": "Confirm Universal coverage entitlement",
+              "body": "Check that Ministry of Public Health is the body that accepts Universal coverage entitlement for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Universal coverage entitlement. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Universal coverage entitlement and save the reference number. Use it if you later ask about Disease-control notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry covers basic education, the ONET examinations and school administration outside higher education.",
+      "services": [
+        {
+          "name": "ONET result",
+          "description": "ONET result is handled by Ministry of Education for a resident of Thailand."
+        },
+        {
+          "name": "School transfer file",
+          "description": "School transfer file is handled by Ministry of Education for a resident of Thailand."
+        },
+        {
+          "name": "Basic education certificate",
+          "description": "Basic education certificate is handled by Ministry of Education for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "ONET result does not show the applicant in Thailand",
+        "School transfer file was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start ONET result only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for School transfer file; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ONET result",
+          "steps": [
+            {
+              "title": "Confirm ONET result",
+              "body": "Check that Ministry of Education is the body that accepts ONET result for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for ONET result. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit ONET result and save the reference number. Use it if you later ask about Basic education certificate."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher",
+      "name": "Ministry of Higher Education, Science, Research and Innovation",
+      "icon": "University",
+      "description": "Higher education, science and research are a separate ministry from basic education, including TCAS university admission.",
+      "services": [
+        {
+          "name": "TCAS admission",
+          "description": "TCAS admission is handled by Ministry of Higher Education, Science, Research and Innovation for a resident of Thailand."
+        },
+        {
+          "name": "University degree verification",
+          "description": "University degree verification is handled by Ministry of Higher Education, Science, Research and Innovation for a resident of Thailand."
+        },
+        {
+          "name": "Research grant call",
+          "description": "Research grant call is handled by Ministry of Higher Education, Science, Research and Innovation for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "TCAS admission does not show the applicant in Thailand",
+        "University degree verification was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Higher Education, Science, Research and Innovation record"
+      ],
+      "documentTips": [
+        "Start TCAS admission only after the identity document matches the spelling held by Ministry of Higher Education, Science, Research and Innovation.",
+        "Keep the receipt for University degree verification; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File TCAS admission",
+          "steps": [
+            {
+              "title": "Confirm TCAS admission",
+              "body": "Check that Ministry of Higher Education, Science, Research and Innovation is the body that accepts TCAS admission for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for TCAS admission. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit TCAS admission and save the reference number. Use it if you later ask about Research grant call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, the Revenue Department and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Revenue Department filing",
+          "description": "Revenue Department filing is handled by Ministry of Finance for a resident of Thailand."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Thailand."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Revenue Department filing does not show the applicant in Thailand",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Revenue Department filing only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Revenue Department filing",
+          "steps": [
+            {
+              "title": "Confirm Revenue Department filing",
+              "body": "Check that Ministry of Finance is the body that accepts Revenue Department filing for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Revenue Department filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Revenue Department filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Landmark",
+      "description": "The interior ministry covers provincial administration, local registers and the civil registration that issues the national ID.",
+      "services": [
+        {
+          "name": "National ID card",
+          "description": "National ID card is handled by Ministry of Interior for a resident of Thailand."
+        },
+        {
+          "name": "House registration",
+          "description": "House registration is handled by Ministry of Interior for a resident of Thailand."
+        },
+        {
+          "name": "Provincial office enquiry",
+          "description": "Provincial office enquiry is handled by Ministry of Interior for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "National ID card does not show the applicant in Thailand",
+        "House registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Interior record"
+      ],
+      "documentTips": [
+        "Start National ID card only after the identity document matches the spelling held by Ministry of Interior.",
+        "Keep the receipt for House registration; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National ID card",
+          "steps": [
+            {
+              "title": "Confirm National ID card",
+              "body": "Check that Ministry of Interior is the body that accepts National ID card for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National ID card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National ID card and save the reference number. Use it if you later ask about Provincial office enquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs Thai missions and consular protection. Passports are issued by the consular department.",
+      "services": [
+        {
+          "name": "Thai passport",
+          "description": "Thai passport is handled by Ministry of Foreign Affairs for a resident of Thailand."
+        },
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Thailand."
+        },
+        {
+          "name": "Visa information for visitors",
+          "description": "Visa information for visitors is handled by Ministry of Foreign Affairs for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Thai passport does not show the applicant in Thailand",
+        "Consular assistance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Thai passport only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Consular assistance; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Thai passport",
+          "steps": [
+            {
+              "title": "Confirm Thai passport",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Thai passport for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Thai passport. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Thai passport and save the reference number. Use it if you later ask about Visa information for visitors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers corrections, the justice fund and legal execution, separate from the courts.",
+      "services": [
+        {
+          "name": "Justice fund enquiry",
+          "description": "Justice fund enquiry is handled by Ministry of Justice for a resident of Thailand."
+        },
+        {
+          "name": "Legal execution query",
+          "description": "Legal execution query is handled by Ministry of Justice for a resident of Thailand."
+        },
+        {
+          "name": "Corrections visit rule",
+          "description": "Corrections visit rule is handled by Ministry of Justice for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Justice fund enquiry does not show the applicant in Thailand",
+        "Legal execution query was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Justice fund enquiry only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Legal execution query; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Justice fund enquiry",
+          "steps": [
+            {
+              "title": "Confirm Justice fund enquiry",
+              "body": "Check that Ministry of Justice is the body that accepts Justice fund enquiry for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Justice fund enquiry. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Justice fund enquiry and save the reference number. Use it if you later ask about Corrections visit rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Cooperatives",
+      "icon": "Wheat",
+      "description": "Agriculture and cooperatives cover farm policy, the Bank for Agriculture and Agricultural Cooperatives and cooperatives.",
+      "services": [
+        {
+          "name": "BAAC farm loan",
+          "description": "BAAC farm loan is handled by Ministry of Agriculture and Cooperatives for a resident of Thailand."
+        },
+        {
+          "name": "Cooperative registration",
+          "description": "Cooperative registration is handled by Ministry of Agriculture and Cooperatives for a resident of Thailand."
+        },
+        {
+          "name": "Crop insurance notice",
+          "description": "Crop insurance notice is handled by Ministry of Agriculture and Cooperatives for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "BAAC farm loan does not show the applicant in Thailand",
+        "Cooperative registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture and Cooperatives record"
+      ],
+      "documentTips": [
+        "Start BAAC farm loan only after the identity document matches the spelling held by Ministry of Agriculture and Cooperatives.",
+        "Keep the receipt for Cooperative registration; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BAAC farm loan",
+          "steps": [
+            {
+              "title": "Confirm BAAC farm loan",
+              "body": "Check that Ministry of Agriculture and Cooperatives is the body that accepts BAAC farm loan for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for BAAC farm loan. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit BAAC farm loan and save the reference number. Use it if you later ask about Crop insurance notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "icon": "Train",
+      "description": "Transport covers the Department of Land Transport, rail and aviation policy. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Land transport driving licence",
+          "description": "Land transport driving licence is handled by Ministry of Transport for a resident of Thailand."
+        },
+        {
+          "name": "Vehicle registration book",
+          "description": "Vehicle registration book is handled by Ministry of Transport for a resident of Thailand."
+        },
+        {
+          "name": "Rail complaint",
+          "description": "Rail complaint is handled by Ministry of Transport for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Land transport driving licence does not show the applicant in Thailand",
+        "Vehicle registration book was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport record"
+      ],
+      "documentTips": [
+        "Start Land transport driving licence only after the identity document matches the spelling held by Ministry of Transport.",
+        "Keep the receipt for Vehicle registration book; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land transport driving licence",
+          "steps": [
+            {
+              "title": "Confirm Land transport driving licence",
+              "body": "Check that Ministry of Transport is the body that accepts Land transport driving licence for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Land transport driving licence. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Land transport driving licence and save the reference number. Use it if you later ask about Rail complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "Energy covers fuel, electricity policy and the relationship with the state energy enterprises.",
+      "services": [
+        {
+          "name": "Fuel price notice",
+          "description": "Fuel price notice is handled by Ministry of Energy for a resident of Thailand."
+        },
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Energy for a resident of Thailand."
+        },
+        {
+          "name": "Energy business licence",
+          "description": "Energy business licence is handled by Ministry of Energy for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Fuel price notice does not show the applicant in Thailand",
+        "Electricity connection was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy record"
+      ],
+      "documentTips": [
+        "Start Fuel price notice only after the identity document matches the spelling held by Ministry of Energy.",
+        "Keep the receipt for Electricity connection; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fuel price notice",
+          "steps": [
+            {
+              "title": "Confirm Fuel price notice",
+              "body": "Check that Ministry of Energy is the body that accepts Fuel price notice for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Fuel price notice. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Fuel price notice and save the reference number. Use it if you later ask about Energy business licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour",
+      "icon": "Briefcase",
+      "description": "Labour covers social security, the social security fund and labour protection. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Social Security Fund claim",
+          "description": "Social Security Fund claim is handled by Ministry of Labour for a resident of Thailand."
+        },
+        {
+          "name": "Unemployment notice",
+          "description": "Unemployment notice is handled by Ministry of Labour for a resident of Thailand."
+        },
+        {
+          "name": "Labour protection complaint",
+          "description": "Labour protection complaint is handled by Ministry of Labour for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Social Security Fund claim does not show the applicant in Thailand",
+        "Unemployment notice was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Labour record"
+      ],
+      "documentTips": [
+        "Start Social Security Fund claim only after the identity document matches the spelling held by Ministry of Labour.",
+        "Keep the receipt for Unemployment notice; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social Security Fund claim",
+          "steps": [
+            {
+              "title": "Confirm Social Security Fund claim",
+              "body": "Check that Ministry of Labour is the body that accepts Social Security Fund claim for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social Security Fund claim. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social Security Fund claim and save the reference number. Use it if you later ask about Labour protection complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Development and Human Security",
+      "icon": "HandHeart",
+      "description": "Social development covers child, older-person and disability support. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Child support grant",
+          "description": "Child support grant is handled by Ministry of Social Development and Human Security for a resident of Thailand."
+        },
+        {
+          "name": "Older person allowance",
+          "description": "Older person allowance is handled by Ministry of Social Development and Human Security for a resident of Thailand."
+        },
+        {
+          "name": "Disability registration",
+          "description": "Disability registration is handled by Ministry of Social Development and Human Security for a resident of Thailand."
+        }
+      ],
+      "commonIssues": [
+        "Child support grant does not show the applicant in Thailand",
+        "Older person allowance was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Development and Human Security record"
+      ],
+      "documentTips": [
+        "Start Child support grant only after the identity document matches the spelling held by Ministry of Social Development and Human Security.",
+        "Keep the receipt for Older person allowance; local counters in Thailand ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Child support grant",
+          "steps": [
+            {
+              "title": "Confirm Child support grant",
+              "body": "Check that Ministry of Social Development and Human Security is the body that accepts Child support grant for a resident of Thailand, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Child support grant. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Child support grant and save the reference number. Use it if you later ask about Disability registration."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
